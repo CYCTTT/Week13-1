@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aero 系列辦公周邊 — 新品上市展示網站</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">A</span>
+        <span>
+          Aero 系列辦公周邊
+          <span class="brand-sub">新產品上市展示網站（純前端試跑版）</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="主導覽">
+        <a href="#catalog">產品型錄</a>
+        <a href="#spaces">應用場域</a>
+        <a href="#notes">專案確認紀錄</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">12/08 新品線上發表會前試跑展示</span>
+          <h1>高效簡約的 Aero 系列辦公與教學周邊</h1>
+          <p class="hero-desc">
+            彙整完成之 Aero 系列新品資料包，涵蓋輸入裝置、簡報配件、音訊設備、高速儲存與商務筆電，搭配教學與商務會議空間實景展示。
+          </p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-primary">瀏覽全系列產品</a>
+            <a href="#spaces" class="btn btn-ghost">查看應用場域</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong id="metric-products">9 項</strong>
+              <span>整理產品型號</span>
+            </div>
+            <div class="metric-item">
+              <strong>6 款</strong>
+              <span>透明去背產品實拍</span>
+            </div>
+            <div class="metric-item">
+              <strong>5 大</strong>
+              <span>WebP 應用場域圖</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase" aria-label="精選去背產品預覽">
+          <div class="hero-showcase-grid">
+            <div class="showcase-tile">
+              <img src="./assets/images/products/mouse.png" alt="Aero 靜音無線滑鼠" />
+              <span>P101 靜音無線滑鼠</span>
+            </div>
+            <div class="showcase-tile">
+              <img src="./assets/images/products/presenter.png" alt="多功能雷射簡報筆" />
+              <span>P102 雷射簡報筆</span>
+            </div>
+            <div class="showcase-tile">
+              <img src="./assets/images/products/headset.png" alt="旗艦降噪無線耳機" />
+              <span>P301 降噪耳機</span>
+            </div>
+            <div class="showcase-tile">
+              <img src="./assets/images/products/laptop.png" alt="極輕薄商務筆電" />
+              <span>P401 商務筆電</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Aero 系列產品型錄</h2>
+            <p>依分類篩選或搜尋型號與特色，點擊「查看規格」檢視完整資訊。</p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div id="category-filters" class="filter-pills" role="tablist" aria-label="產品分類篩選"></div>
+          <div class="search-box">
+            <input
+              id="search-input"
+              type="search"
+              placeholder="搜尋型號、名稱或特色（例如 P101、快充）"
+              aria-label="搜尋產品"
+            />
+          </div>
+        </div>
+
+        <div id="product-grid" class="product-grid"></div>
+      </div>
+    </section>
+
+    <section id="spaces" class="section spaces-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>應用場域與空間展示</h2>
+            <p>列表採用 320px WebP 縮圖快速載入，點擊任一空間可放大檢視 1280px 高畫質大圖與建議搭配設備。</p>
+          </div>
+        </div>
+        <div id="space-grid" class="space-grid"></div>
+      </div>
+    </section>
+
+    <section id="notes" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>專案整理與待確認紀錄</h2>
+            <p>彙整自「04 工作交付」文件，供主管審閱與 12/08 發表會前最後確認。</p>
+          </div>
+        </div>
+        <div class="status-panel">
+          <article class="info-box">
+            <h3>待主管／團隊確認項目</h3>
+            <ul>
+              <li><strong>P301 旗艦降噪無線耳機</strong>：目前標準定價為 NT$ 3,990，早鳥定價尚未確認，需於下次會議向主管確認。</li>
+              <li><strong>P403 環保玻璃隨行水瓶（新品禮贈）</strong>：缺少分類、特色與定價，尚待確認是否納入首波上市型錄。</li>
+              <li><strong>P202 / P302 / P402 產品圖</strong>：目前素材包無對應實拍圖，暫以向量圖示標記「圖片待補」。</li>
+            </ul>
+          </article>
+          <article class="info-box">
+            <h3>素材與規格整理摘要</h3>
+            <ul>
+              <li><strong>產品文案</strong>：已將 10 份零散文字檔清洗並合併重複的 P401，統一輸出為 9 項產品資料。</li>
+              <li><strong>宣傳空間圖</strong>：5 張空間情境照已批次轉為 WebP（大圖最長邊 1280px、縮圖 320px）。</li>
+              <li><strong>去背產品圖</strong>：6 項產品圖已全部完成透明背景 PNG 去背，原始檔案均完整保留。</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      Aero 系列辦公周邊上市宣傳專案 ・ 靜態前端展示頁面（資料來源：04 工作交付）
+    </div>
+  </footer>
+
+  <div id="detail-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close" type="button" aria-label="關閉視窗">&times;</button>
+      <div id="modal-body" class="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
